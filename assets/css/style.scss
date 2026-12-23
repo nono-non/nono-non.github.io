@@ -251,7 +251,7 @@ body, p, li {
 
 #markdown-toc > li {
   font-weight: bold;
-  font-size: 15px;
+  font-size: 14px;
   border-bottom: dotted 1px var(--main-color-light);
   position: relative;
   padding: 6px 0 6px 18px; /* 左側にポッチ（●）を置くためのスペースを作る */
@@ -267,7 +267,7 @@ body, p, li {
   transform: translateY(-50%);/*topとセットで使うtopだけだと綺麗に真ん中にならないのでこれをやると綺麗に真ん中になる*/
   width: 6px;/*縦と横を決めると縦6横6の四角が作られる*/
   height: 6px;
-  background-color: var(--main-color); /* 作った円をメインカラーにする */
+  background-color: var(--text-color); /* 作った円をメインカラーにする */
   border-radius: 50%; /* まんまるにする */
 }
 
