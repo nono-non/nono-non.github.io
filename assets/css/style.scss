@@ -468,7 +468,7 @@ body, p, li {
   font-weight: bold;
   font-size: 1.1rem;
   color: #3e2f2d;
-  margin: 0.2rem 0 0.4rem;
+  padding: 0.1rem 0 0.4rem;
 }
 
 .company-card__header p {
@@ -479,7 +479,7 @@ body, p, li {
 
 /* カードの本文 */
 .company-card__body {
-  padding: 1.3rem 1.5rem;
+  padding: 0.7rem 1.5rem 1.3rem;
 }
 
 .company-card__item {
