@@ -15,7 +15,7 @@ excerpt: "ブログの説明を書く”
 
 <div class="toc-box" markdown="1">
 
-もくじ
+CONTENTS
 * TOC
 {:toc}
 
