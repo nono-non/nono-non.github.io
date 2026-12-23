@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "のバリュエーション分析してみる"
+title: "COMPANYNAMEのバリュエーション分析してみる"
 date: YYYY-MM-DD
 image: /images/YYYY-MM-DD-graph1.png
 categories: CATEGORY
@@ -25,7 +25,7 @@ excerpt: "ブログの説明"
 <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vR1yisiDY6gQ6B0Zz0WiuQ49qeil7gbvQOFUqTnoROSAE2TReV2XP0DsH4swJUc3dPfCf6seTxXdBK3/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false&range=A1:K15" width="100%" height=“570”
 ></iframe>
 <span class="small-text">
-出典：「有価証券報告書」を基に作成</span>
+出典：COMPANYNAME「有価証券報告書」を基に作成</span>
 
 
 ## グラフでみる株価のようす

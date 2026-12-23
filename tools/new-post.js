@@ -1,11 +1,13 @@
 'use strict';
 
 //☆使い方☆//
-// 下のDATEに日付とカテゴリー、どのテンプレをコピーしたいかを入力し「node ./tools/new-post.js」コマンドをgitbashに入力すると記事の元が作成される
+// 下のDATEに日付、カテゴリー、会社名、どのテンプレをコピーしたいかを入力し「node ./tools/new-post.js」コマンドをgitbashに入力すると記事の元が作成される
 
-const DATE = '2026-12-23';
+const DATE = '2026-12-18';
+const TEMPLETENAME = "template-val.md";
+const COMPANYNAME = 'ライフドリンクカンパニー';
+
 const CATEGORY = 'kabu';
-const TEMPLETENAME = "template-fin.md";
 
 //ファイル操作とパスをこのファイル基準にするライブラリを取得
 const fs = require("node:fs");
@@ -18,7 +20,8 @@ const newFilePath = path.join(__dirname,"../_posts", `${DATE}-${CATEGORY}.md`);
 //テンプレを取得し日付とカテゴリーを追加
 const resource = fs.readFileSync(templatePath, "utf8")
 .replaceAll("YYYY-MM-DD", DATE)
-.replaceAll("CATEGORY" , CATEGORY);
+.replaceAll("CATEGORY" , CATEGORY)
+.replaceAll('COMPANYNAME',COMPANYNAME);
 
 //ファイルを作成してテンプレを転記する
 //{ flag: "wx" }はファイルがあるとエラーになる
