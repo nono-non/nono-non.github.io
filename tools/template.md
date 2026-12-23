@@ -25,7 +25,7 @@ CONTENTS
 
 <div class="company-card">
   <div class="company-card__header">
-    <span class="company-card__label">COMPANY PROFILE</span>
+    <span class="company-card__label">COMPANY PROFILE</span><br>
     <span class="text-big">COMPANYNAME</span>
     <p>水・お茶・炭酸水を中心とする飲料メーカー</p>
   </div>

@@ -466,14 +466,9 @@ body, p, li {
 
 .text-big {
   font-weight: bold;
-  font-size: 15px;
-  color: #3e2f2d;
-}
-
-.company-card__header h2 {
-  margin: 0.7rem 0 0.4rem;
-  color: #3e2f2d;
   font-size: 1.4rem;
+  color: #3e2f2d;
+  margin: 0.2rem 0 0.4rem;
 }
 
 .company-card__header p {
@@ -510,7 +505,7 @@ body, p, li {
   margin-top: 1.2rem;
   padding: 1.1rem;
   background: var(--label-color);//#f8f5f1
-  border-radius: 10px;
+  border-radius: 11px;
 }
 
 .company-card__topic ul {
