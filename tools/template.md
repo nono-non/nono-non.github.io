@@ -21,7 +21,7 @@ CONTENTS
 
 </div>
 
-## どんな会社なの？？
+## どんな会社？
 
 <div class="company-card">
   <div class="company-card__header">
