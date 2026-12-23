@@ -78,7 +78,7 @@ CONTENTS
 ## 経営指標まとめ
 <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTz11C-8hDgrrvPOnEmzwZpm5SNrRJV45sEkJ2wL9Y6LzSulQ5dg_Z3SbD4M2x4vP1WBQUHtKqshTWp/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false&range=A86:K101" width="100%" height="600"></iframe>
 <span class="small-text">
-出典：COMPANYNAME「有価証券報告書」を基に作成</span>
+出典：COMPANYNAME「有価証券報告書」</span>
 
 
 ### 業績どうなってる？
@@ -105,7 +105,7 @@ CONTENTS
 <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vR1yisiDY6gQ6B0Zz0WiuQ49qeil7gbvQOFUqTnoROSAE2TReV2XP0DsH4swJUc3dPfCf6seTxXdBK3/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false&range=A1:K15" width="100%" height=“570”
 ></iframe>
 <span class="small-text">
-出典：COMPANYNAME「有価証券報告書」を基に作成</span>
+出典：COMPANYNAME「有価証券報告書」</span>
 
 ### 株価と利益の動きをチェック
 ![株価と利益のグラフ](/images/YYYY-MM-DD-graph5.png "株価と利益のグラフ")
