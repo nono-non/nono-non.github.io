@@ -132,6 +132,7 @@ CONTENTS
 ---
 <div class="company-card">
     <div class="company-card__topic">
+      <div class="company-card__topicbody">
       <span class="text-big">💡 自分用メモ</span>
       <ul>
         <li>新工場の稼働</li>
@@ -139,4 +140,5 @@ CONTENTS
         <li>M&Aによる生産・物流拠点の拡大</li>
       </ul>
     </div>
+      </div>
 </div>
