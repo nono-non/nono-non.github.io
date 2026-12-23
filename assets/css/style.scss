@@ -474,7 +474,7 @@ body, p, li {
 .text-big svg {
   width: 1.15em;            /* 文字サイズ（.text-big）と同じ大きさに自動調整 */
   height: 1.15em;
-  stroke: var(--main-color); /*ローズグレージュにする場合。文字と同じ茶色なら消してOK */
+  /*stroke: var(--main-color); *//*ローズグレージュにする場合。文字と同じ茶色なら消してOK */
   stroke-width: 2;       /* 線の太さ（少し細めにするなら 1.75） */
   vertical-align: -0.25em; /* 文字との縦位置を微調整 */
   margin-right: 4px;     /* 「誰に売っている？」との隙間 */
@@ -488,7 +488,7 @@ body, p, li {
 
 /* カードの本文 */
 .company-card__body {
-  padding: 0.5rem 1.5rem 1.1rem;
+  padding: 0.2rem 1.5rem 1.1rem;
 }
 
 .company-card__item {
