@@ -9,4 +9,5 @@ defaults:
       type: "posts"
     values:
       hide_global_nav: true
-
+exclude:
+  - tools/
