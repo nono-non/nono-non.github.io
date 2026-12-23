@@ -496,15 +496,15 @@ body, p, li {
 /* 注目ポイント */
 .company-card__topic {
   margin-top: 1.1rem;
-  padding: 1.0rem;
+  padding: 1.0rem 0.5rem;
   background: var(--label-color);//#f8f5f1
   border-radius: 11px;
 }
 
 .company-card__topic ul {
   margin-bottom: 0;
-  padding-left: 1.4rem;
-  line-height: 1.7;
+  padding-left: 1.3rem;
+  line-height: 1.8;
 }
 
 /* ==========================================
