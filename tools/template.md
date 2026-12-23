@@ -130,4 +130,15 @@ CONTENTS
 - 自分の評価・投資判断メモとか
 
 ---
-📝自分用メモ📝<br>
+<div class="company-card">
+  <div class="company-card__body">
+    <div class="company-card__topic">
+      <span class="text-big">💡 自分用メモ</span>
+      <ul>
+        <li>新工場の稼働</li>
+        <li>既存工場の生産ライン増設</li>
+        <li>M&Aによる生産・物流拠点の拡大</li>
+      </ul>
+    </div>
+  </div>
+</div>
