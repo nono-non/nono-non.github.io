@@ -453,7 +453,7 @@ body, p, li {
 /* 上部のタイトル部分 */
 .company-card__header {
   padding: 1.5rem;
-  background: #f5eee7;
+  background: var(--label-color);/*f5eee7*/
 }
 
 .company-card__label {
@@ -466,7 +466,7 @@ body, p, li {
 
 .text-big {
   font-weight: bold;
-  font-size: 1.4rem;
+  font-size: 1.1rem;
   color: #3e2f2d;
   margin: 0.2rem 0 0.4rem;
 }
@@ -485,13 +485,6 @@ body, p, li {
 .company-card__item {
   padding: 1rem 0;
   border-bottom: 1px dotted #e5d8ca;
-}
-
-.company-card__item h3,
-.company-card__topic h3 {
-  margin: 0 0 0.5rem;
-  color: #3e2f2d;
-  font-size: 1rem;
 }
 
 .company-card__item p {
