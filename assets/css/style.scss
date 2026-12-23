@@ -217,7 +217,7 @@ body, p, li {
   background-color: #ffffff;
   box-shadow: 0 4px 12px rgba(74, 59, 58, 0.06); /* ほんのり影 */
   border-radius: 12px 12px 12px 12px; /* 右側だけ角丸にする時は真ん中二つだけ指定して両脇は0 */
-  padding: 0.5rem 1.0rem 0.2rem;
+  padding: 0.5rem 1.0rem 0rem;
   border: 1px solid var(--main-color-light); /* メインカラーの薄い枠線 */
   width: fit-content;/* ① 【超重要】幅を「中身の文字の長さぴったり（自動）」にする */
   margin: 0 auto;/*0 auto 0 autoのこと上下は0px左右は余った文を自動で半分にして振り分けてくれる。つまり最大500と設定してるので、ブラウザがそれより大きい場合500より余った幅を二つに割って左右に空白として入れてくれるのでちょうど真ん中に来る*/
@@ -229,7 +229,7 @@ body, p, li {
   font-size: 1.0em;
   font-weight: bold;
   color: var(--text-color);
-  margin-bottom:5px;
+  margin-bottom:4px;
   letter-spacing: 0.2em;
 }
 
@@ -238,13 +238,13 @@ body, p, li {
   padding-left: 0px; /* ポッチを自作するため外枠の余白をリセット */
   list-style: none; /* デフォルトの黒丸を削除 */
   margin-top:0px;
-  margin-bottom: 7px;
+  margin-bottom: 6px;
 }
 
 #markdown-toc ul {
   position: relative;
   padding-left: 15px; /* 親（大見出し）からのインデント（少し右に下げる） */
-  margin: 4px 0 2px 0;
+  margin: 4px 0 1px 0;
   list-style: none;
 }
 
