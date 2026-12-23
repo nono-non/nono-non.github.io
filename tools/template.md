@@ -26,14 +26,14 @@ CONTENTS
 <div class="company-card">
   <div class="company-card__header">
     <span class="company-card__label">COMPANY PROFILE</span>
-    <h4>COMPANYNAME</h4>
+    <span class="text-big">COMPANYNAME</span>
     <p>水・お茶・炭酸水を中心とする飲料メーカー</p>
   </div>
 
   <div class="company-card__body">
 
     <section class="company-card__item">
-      <h5>🥤 何を作っている会社？</h5>
+      <span class="text-big">🥤 何を作っている会社？</span>
       <p>
         水・お茶・炭酸水など、
         日常的に飲まれるペットボトル飲料が主力。
@@ -41,7 +41,7 @@ CONTENTS
     </section>
 
     <section class="company-card__item">
-      <h5>🏪 誰に売っている？</h5>
+      <span class="text-big">🏪 誰に売っている？</span>
       <p>
         スーパーやドラッグストア向けのPB商品、
         OEM受託、自社ブランド・ECなど。
@@ -49,7 +49,7 @@ CONTENTS
     </section>
 
     <section class="company-card__item">
-      <h5>🏭 どうやって利益を出す？</h5>
+      <span class="text-big">🏭 どうやって利益を出す？</span>
       <p>
         人気の飲料に品目を絞り、大量生産することで
         コストを抑える。自社工場や物流網も強み。
@@ -57,7 +57,7 @@ CONTENTS
     </section>
 
     <section class="company-card__item">
-      <h5>🌏 海外展開は？</h5>
+      <span class="text-big">🌏 海外展開は？</span>
       <p>
         国内市場が中心。国内のPB需要や節約志向が
         事業機会になる。
@@ -65,7 +65,7 @@ CONTENTS
     </section>
 
     <div class="company-card__topic">
-      <h5>💡 最近の注目ポイント</h5>
+      <span class="text-big">💡 最近の注目ポイント</span>
       <ul>
         <li>新工場の稼働</li>
         <li>既存工場の生産ライン増設</li>
