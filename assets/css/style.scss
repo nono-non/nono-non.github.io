@@ -16,7 +16,7 @@
    ========================================== */
 /*大元のpタグやh1タグに装飾する時.main-contentつけないと強さで負けてしまって反映されない！！注意*/
 body {
-  background-color: #Fcfbf7; /* 好みのオフホワイトfaf6f6 faf6f0 fcfbf7や薄いピンク・グレーなど */
+  background-color: #ffffff; /* 好みのオフホワイトfaf6f6 faf6f0 fcfbf7や薄いピンク・グレーなど */
 }
 
 html {
@@ -124,7 +124,7 @@ body, p, li {
   box-sizing: border-box;
   margin-bottom:36px;
   display: flex;
-  background: #f2efe7;
+  background: #Fcfbf7;/*f2efe7*/
   justify-content: center; /* 水平f3ebe4方向のf7efe6中央fff1e8揃え */
   align-items: center;     /* 垂直方向のf4f1ee中央揃え */
   height: 50px;            /* 高さを少しゆとりを持たせる */
@@ -438,6 +438,78 @@ body, p, li {
     box-sizing: border-box;
     font-size: 18px;
   }
+}
+
+.company-card {
+  margin: 2.5rem 0;
+  border: 1px solid #eadfd3;
+  border-radius: 18px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(62, 47, 45, 0.06);
+}
+
+/* 上部のタイトル部分 */
+.company-card__header {
+  padding: 1.5rem;
+  background: #f5eee7;
+}
+
+.company-card__label {
+  display: inline-block;
+  color: #795548;
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  font-weight: bold;
+}
+
+.company-card__header h2 {
+  margin: 0.7rem 0 0.4rem;
+  color: #3e2f2d;
+  font-size: 1.4rem;
+}
+
+.company-card__header p {
+  margin: 0;
+  color: #795548;
+  font-size: 0.9rem;
+}
+
+/* カードの本文 */
+.company-card__body {
+  padding: 1.3rem 1.5rem;
+}
+
+.company-card__item {
+  padding: 1rem 0;
+  border-bottom: 1px dotted #e5d8ca;
+}
+
+.company-card__item h3,
+.company-card__topic h3 {
+  margin: 0 0 0.5rem;
+  color: #3e2f2d;
+  font-size: 1rem;
+}
+
+.company-card__item p {
+  margin: 0;
+  line-height: 1.8;
+  font-size: 0.92rem;
+}
+
+/* 注目ポイント */
+.company-card__topic {
+  margin-top: 1.2rem;
+  padding: 1.1rem;
+  background: #f8f5f1;
+  border-radius: 12px;
+}
+
+.company-card__topic ul {
+  margin-bottom: 0;
+  padding-left: 1.4rem;
+  line-height: 1.9;
 }
 
 /* ==========================================

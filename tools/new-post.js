@@ -3,11 +3,11 @@
 //☆使い方☆//
 // 下のDATEに日付、カテゴリー、会社名、どのテンプレをコピーしたいかを入力し「node ./tools/new-post.js」コマンドをgitbashに入力すると記事の元が作成される
 
-const DATE = '2026-12-18';
-const TEMPLETENAME = "template-val.md";
-const COMPANYNAME = 'ライフドリンクカンパニー';
+const DATE = '2026-12-23';
+const COMPANYNAME = 'テスト';
 
 const CATEGORY = 'kabu';
+const TEMPLETENAME = "template.md";
 
 //ファイル操作とパスをこのファイル基準にするライブラリを取得
 const fs = require("node:fs");
