@@ -4,7 +4,7 @@
 // 下のDATEに日付、カテゴリー、会社名、どのテンプレをコピーしたいかを入力し「node ./tools/new-post.js」コマンドをgitbashに入力すると記事の元が作成される
 
 const DATE = '2026-12-20';
-const COMPANYNAME = 'テスト';
+const COMPANYNAME = 'ライフドリンクカンパニー';
 
 const CATEGORY = 'kabu';
 const TEMPLETENAME = "template.md";
