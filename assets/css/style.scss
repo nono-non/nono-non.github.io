@@ -577,17 +577,36 @@ margin-bottom: 0.8rem;
 .memo-sticky-box {
   position: relative;
   background-color: #FAF6F3;
-  border: 1px solid #EADFD9;
-  border-radius: 6px;
-  padding: 24px 18px 18px;
+ 
+
+  padding: 4px 18px 18px;
   box-shadow: 0 2px 6px rgba(121, 85, 72, 0.06);
   color: #795548;
   box-sizing: border-box;
 }
 
 .memo-sticky-box p {
-  margin: 0;
+  margin: 0;}
+
+/* 左上のさりげないMEMOラベル */
+.memo-sticky-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.78em;       /* 本文より少し小さめにして主張を抑える */
+  font-weight: 600;
+  letter-spacing: 0.08em;  /* 英語の字間を少し広げると雑誌っぽく上品に */
+  color: #B38885;          /* 少し濃くしたローズグレージュ（薄い茶色 #9A847D でもOK） */
+  margin-bottom: 8px;      /* 下の本文との隙間 */
 }
+
+.memo-sticky-label svg {
+  width: 14px;
+  height: 14px;
+  stroke: #B38885;         /* 文字と同じ色に揃える */
+  stroke-width: 1.75;      /* 少し細めにして繊細に */
+}
+
 
 /*記事下部の前の記事次の記事*/
 .post-navigation {
