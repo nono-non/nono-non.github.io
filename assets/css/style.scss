@@ -595,8 +595,6 @@ margin-bottom: 0.8rem;
 .memo-sticky-box {
   position: relative;
   background-color: #FAF6F3;
- 
-
   padding: 6px 18px 18px;
   box-shadow: 0 2px 6px rgba(121, 85, 72, 0.06);
   color: #795548;
@@ -614,14 +612,14 @@ margin-bottom: 0.8rem;
   font-size: 0.9em;       /* 本文より少し小さめにして主張を抑える */
   font-weight: 600;
   letter-spacing: 0.08em;  /* 英語の字間を少し広げると雑誌っぽく上品に */
-  color: #B38885;          /* 少し濃くしたローズグレージュ（薄い茶色 #9A847D でもOK） */
+  color: var(--text-color);          /* b38885少し濃くしたローズグレージュ（薄い茶色 #9A847D でもOK） */
   margin-bottom: 8px;      /* 下の本文との隙間 */
 }
 
 .memo-sticky-label svg {
   width: 16px;
   height: 16px;
-  stroke: #B38885;         /* 文字と同じ色に揃える */
+  stroke: var(--text-color);         /* 文字と同じ色に揃える */
   stroke-width: 1.75;      /* 少し細めにして繊細に */
 }
 
