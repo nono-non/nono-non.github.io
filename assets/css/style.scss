@@ -238,9 +238,9 @@ body, p, li {
  width: 1.15em;            /* 文字サイズ（.text-big）と同じ大きさに自動調整 */
   height: 1.15em;
   /*stroke: var(--main-color); *//*ローズグレージュにする場合。文字と同じ茶色なら消してOK */
-  stroke-width: 1.75;       /* 線の太さ（少し細めにするなら 1.75） */
+  stroke-width: 2;       /* 線の太さ（少し細めにするなら 1.75） */
   vertical-align: -0.25em; /* 文字との縦位置を微調整 */
-  margin-right: 2px;    
+  margin-right: 3px;    
   stroke: var(--text-color);         /* 文字と同じ色に揃える */
     /* 少し細めにして繊細に */
 }
