@@ -1,0 +1,12 @@
+<div class="memo-sticky-wrap">
+  <div class="memo-sticky-tape" aria-hidden="true"></div>
+  <div class="memo-sticky-box">
+    <div class="memo-sticky-label">
+      <i data-lucide="notebook-pen"></i>
+      <span>MEMO</span>
+    </div>
+
+    {{ include.memo | markdownify }}
+
+  </div>
+</div>

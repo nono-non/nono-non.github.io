@@ -1,0 +1,35 @@
+<div class="company-card">
+  <div class="company-card__header">
+    <span class="company-card__label">COMPANY PROFILE</span><br>
+    <div class="company-name">{{ company_name | strip }}</div>
+     {{ company_intro | markdownify }}
+  </div>
+
+  <div class="company-card__body">
+
+    <section class="company-card__item">
+      <div class="text-big"><i data-lucide="building"></i> 何を作っている会社？</div>
+       {{ company_products | markdownify }}
+    </section>
+
+    <section class="company-card__item">
+      <div class="text-big"><i data-lucide="handbag"></i> 誰に売っている？</div>
+       {{ company_customers | markdownify }}
+    </section>
+
+    <section class="company-card__item">
+      <div class="text-big"><i data-lucide="circle-dollar-sign"></i> どうやって利益を出す？</div>
+       {{ company_profit | markdownify }}
+    </section>
+
+    <section class="company-card__item">
+      <div class="text-big"><i data-lucide="plane"></i> 海外展開は？</div>
+      {{ company_overseas | markdownify }}
+    </section>
+
+    <div class="company-card__topic">
+      <div class="text-big"><i data-lucide="lightbulb"></i> 最近の注目ポイント</div>
+     {{ company_topics | markdownify }}
+    </div>
+  </div>
+</div>

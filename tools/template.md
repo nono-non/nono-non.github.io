@@ -23,53 +23,36 @@ excerpt: "ブログの説明を書く"
 
 ## どんな会社？
 
-<div class="company-card">
-  <div class="company-card__header">
-    <span class="company-card__label">COMPANY PROFILE</span><br>
-    <div class="company-name">COMPANYNAME</div>
-    <p>〇〇</p>
-  </div>
+{% capture company_name %}
+COMPANYNAME
+{% endcapture %}
 
-  <div class="company-card__body">
+{% capture company_intro %}
+〇〇
+{% endcapture %}
 
-    <section class="company-card__item">
-      <div class="text-big"><i data-lucide="building"></i> 何を作っている会社？</div>
-      <p>
-        〇〇
-      </p>
-    </section>
+{% capture company_products %}
+〇〇
+{% endcapture %}
 
-    <section class="company-card__item">
-      <div class="text-big"><i data-lucide="handbag"></i> 誰に売っている？</div>
-      <p>
-        〇〇
-      </p>
-    </section>
+{% capture company_customers %}
+〇〇
+{% endcapture %}
 
-    <section class="company-card__item">
-      <div class="text-big"><i data-lucide="circle-dollar-sign"></i> どうやって利益を出す？</div>
-      <p>
-        〇〇
-      </p>
-    </section>
+{% capture company_profit %}
+〇〇
+{% endcapture %}
 
-    <section class="company-card__item">
-      <div class="text-big"><i data-lucide="plane"></i> 海外展開は？</div>
-      <p>
-        〇〇
-      </p>
-    </section>
+{% capture company_overseas %}
+〇〇
+{% endcapture %}
 
-    <div class="company-card__topic">
-      <div class="text-big"><i data-lucide="lightbulb"></i> 最近の注目ポイント</div>
-      <ul>
-        <li>〇〇</li>
-        <li>〇〇</li>
-        <li>〇〇</li>
-      </ul>
-    </div>
-  </div>
-</div>
+{% capture company_topics %}
+- 〇〇
+- 〇〇
+{% endcapture %}
+
+{% include company-card.html %}
 
 ## 経営指標まとめ
 <iframe src="https://docs.google.com/spreadsheets/d/e/2PACX-1vTz11C-8hDgrrvPOnEmzwZpm5SNrRJV45sEkJ2wL9Y6LzSulQ5dg_Z3SbD4M2x4vP1WBQUHtKqshTWp/pubhtml?gid=0&amp;single=true&amp;widget=true&amp;headers=false&range=A86:K101" width="100%" height="600"></iframe>
@@ -116,13 +99,12 @@ excerpt: "ブログの説明を書く"
 ## で、結局どうなの？
 
 ---
-<div class="memo-sticky-wrap">
-  <div class="memo-sticky-tape" aria-hidden="true"></div>
-  <div class="memo-sticky-box">
-    <div class="memo-sticky-label">
-      <i data-lucide="notebook-pen"></i>
-      <span>MEMO</span>
-    </div>
-    <p>〇〇</p>
-  </div>
-</div>
+{% capture memo %}
+〇〇メモ書く
+
+- 売上の成長率
+- 営業利益率の変化
+- 今後の海外展開
+{% endcapture %}
+
+{% include memo-sticky.html memo=memo %}
