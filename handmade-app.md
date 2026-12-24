@@ -1,6 +1,5 @@
 ---
 layout: default
-title: "ふぇりーちぇ"
 ---
 
 <div class="section-label">MY APPS & GAMES
