@@ -566,9 +566,9 @@ margin-bottom: 0.8rem;
 
 .memo-sticky-tape {
   width: 35%;
-  min-width: 96px;
+  min-width: 110px;
   max-width: 150px;
-  height: 28px;
+  height: 34px;
   margin: 0 auto -12px;
   position: relative;
   z-index: 1;
@@ -600,7 +600,7 @@ margin-bottom: 0.8rem;
   display: inline-flex;
   align-items: center;
   gap: 4px;
-  font-size: 0.78em;       /* 本文より少し小さめにして主張を抑える */
+  font-size: 0.9em;       /* 本文より少し小さめにして主張を抑える */
   font-weight: 600;
   letter-spacing: 0.08em;  /* 英語の字間を少し広げると雑誌っぽく上品に */
   color: #B38885;          /* 少し濃くしたローズグレージュ（薄い茶色 #9A847D でもOK） */
@@ -608,8 +608,8 @@ margin-bottom: 0.8rem;
 }
 
 .memo-sticky-label svg {
-  width: 14px;
-  height: 14px;
+  width: 16px;
+  height: 16px;
   stroke: #B38885;         /* 文字と同じ色に揃える */
   stroke-width: 1.75;      /* 少し細めにして繊細に */
 }
