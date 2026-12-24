@@ -240,7 +240,7 @@ body, p, li {
   /*stroke: var(--main-color); *//*ローズグレージュにする場合。文字と同じ茶色なら消してOK */
   stroke-width: 2;       /* 線の太さ（少し細めにするなら 1.75） */
   vertical-align: -0.25em; /* 文字との縦位置を微調整 */
-  margin-right: 4px;    
+  margin-right: 6px;    
   stroke: var(--text-color);         /* 文字と同じ色に揃える */
     /* 少し細めにして繊細に */
 }
