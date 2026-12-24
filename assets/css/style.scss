@@ -234,6 +234,13 @@ body, p, li {
   letter-spacing: 0.2em;
 }
 
+.toc-box svg {
+  width: 16px;
+  height: 16px;
+  stroke: var(--text-color);         /* 文字と同じ色に揃える */
+  stroke-width: 1.75;      /* 少し細めにして繊細に */
+}
+
 /*markdown-tocは子のulを指してる*/
 #markdown-toc {
   padding-left: 0px; /* ポッチを自作するため外枠の余白をリセット */
