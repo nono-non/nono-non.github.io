@@ -15,7 +15,7 @@ excerpt: "ブログの説明を書く"
 
 <div class="toc-box" markdown="1">
 
-<i data-lucide="book-open"></i>CONTENTS
+<i data-lucide="receipt-text"></i>CONTENTS
 * TOC
 {:toc}
 
