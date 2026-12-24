@@ -130,15 +130,16 @@ CONTENTS
 - 自分の評価・投資判断メモとか
 
 ---
-<div class="company-card">
-    <div class="company-card__topic">
-      <div class="company-card__topicbody">
-      <span class="text-big">💡 自分用メモ</span>
-      <ul>
-        <li>新工場の稼働</li>
-        <li>既存工場の生産ライン増設</li>
-        <li>M&Aによる生産・物流拠点の拡大</li>
-      </ul>
+<div class="memo-sticky-wrap">
+  <div class="memo-sticky-tape" aria-hidden="true"></div>
+  <div class="memo-sticky-box">
+    <div class="memo-sticky-label">
+      <i data-lucide="notebook-pen"></i>
+      <span>MEMO</span>
     </div>
-      </div>
+    <p>ここに文章あいうえおあいうえおあいうえお</p> <p>ここに文章あいうえおあいうえおあいうえお</p>
+
+ <p>ここに文章あいうえおあいうえおあいうえお</p>
+
+  </div>
 </div>
