@@ -609,8 +609,9 @@ margin-bottom: 0.8rem;
 
 /* 左上のさりげないMEMOラベル */
 .memo-sticky-label {
-  /*display: inline-flex;*/
-  align-items: center;
+display: flex;
+  justify-content: center; /* 横方向の中央寄せ */
+  align-items: center; 
   gap: 4px;
   font-size: 0.9em;       /* 本文より少し小さめにして主張を抑える */
   font-weight: 600;
